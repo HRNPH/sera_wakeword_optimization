@@ -1,0 +1,8 @@
+torch>=2.3
+lightning>=2.4
+openwakeword>=0.6
+onnx>=1.16
+onnxruntime
+numpy
+scipy
+soundfile

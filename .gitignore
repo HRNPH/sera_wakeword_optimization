@@ -1,0 +1,29 @@
+# datasets and features - your voice does not belong in a public repo
+data/
+*.npy
+*.wav
+!models/*.onnx
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# os
+.DS_Store
+Thumbs.db
+
+# training artefacts
+*.pt
+*.ckpt
+lightning_logs/
+
+# secrets
+.tts_key
+.ha_token
+.env
+devices.json
+acks/
